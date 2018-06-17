@@ -73,7 +73,7 @@ Over the weekend:
 - [ ] Working on more road geometries, such as turns and hills.
 
 ### Day 4:
-- [ ]Add sound effect and modify the render details.
+- [ ] Add sound effect and modify the render details.
 
 ## Bonus features
 These parts will be done during job searching phase
