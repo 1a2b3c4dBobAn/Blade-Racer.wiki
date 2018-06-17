@@ -41,7 +41,6 @@ This project will implement with the following technologies:
 
 * Vanilla JavaScript for overall structure and game logic,
 * HTML5 Canvas for DOM manipulation and rendering,
-* Web Audio API for sound generation, processing and control. WebAudioAPI allows for simultaneous sounds with more dependable time triggering
 * Webpack to bundle and serve up the various scripts.
 
 In addition to the webpack entry file, there will be following scripts involved in the project.
