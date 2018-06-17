@@ -9,9 +9,9 @@ Functionality & MVP
 This game could give use the arcade playing experience online.
 In Blade Racer, user can:
 
-* Control the car with keyboard
-* Browse the amazing retro future city
-* Experience different road geometry
+- [ ] Control the car with keyboard
+- [ ] Browse the amazing retro future city
+- [ ] Experience different road geometry
 
 And these functionalities would need me to:
 
