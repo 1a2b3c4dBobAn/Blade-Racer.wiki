@@ -82,4 +82,5 @@ These parts will be done during job searching phase
 - [ ] Add shoot em up game mechanism.
 
 
-tutorial reference: https://codeincomplete.com/
+## tutorial reference:
+https://codeincomplete.com/
