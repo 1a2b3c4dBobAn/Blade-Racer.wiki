@@ -62,15 +62,15 @@ Over the weekend:
 ### Day 1: 
 - [ ]Setup all necessary Node modules, including getting webpack up and running. Create webpack.config.js as well as package.json.
 - [ ]Write a basic entry file.
-- [ ]Finish the Loading Assets modul.
-- [ ]Working on the game loop
+- [ ] Finish the Loading Assets modul.
+- [ ] Working on the game loop
 
 ### Day 2: 
-- [ ]Working on player input.
-- [ ]Working on Road Geometry
+- [ ] Working on player input.
+- [ ] Working on Road Geometry
 
 ### Day 3:
-- [ ]Working on more road geometries, such as turns and hills.
+- [ ] Working on more road geometries, such as turns and hills.
 
 ### Day 4:
 - [ ]Add sound effect and modify the render details.
