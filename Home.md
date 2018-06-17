@@ -71,7 +71,7 @@ Day 4: Add sound effect and modify the render details.
 Bonus features
 These parts will be done during job searching phase
 
--[] Add shoot em up game mechanism.
+- [ ] Add shoot em up game mechanism.
 
 
 tutorial reference: https://codeincomplete.com/
