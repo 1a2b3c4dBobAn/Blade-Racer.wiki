@@ -4,7 +4,7 @@ This is my first game project inspired by old school pseudo 3d technique and my 
 
 
 
-Functionality & MVP
+## Functionality & MVP
 
 This game could give use the arcade playing experience online.
 In Blade Racer, user can:
@@ -26,7 +26,7 @@ And these functionalities would need me to:
 - [ ] enable keyboard support to drive the car
 - [ ] Parts of the descriptions come from Code in Complete
 
-Wireframes
+## Wireframes
 
 This app will consist a full-screen canvas displaying everything within.
 
@@ -35,7 +35,7 @@ Above is the game start wireframe, only with game start button and mute sound bu
 Above is the racing game wireframe, on top right there are stop button and mute sound button.
 
 
-Architecture and Technologies
+## Architecture and Technologies
 
 This project will implement with the following technologies:
 
@@ -53,7 +53,7 @@ In addition to the webpack entry file, there will be following scripts involved 
 * RACING GAME CONSTANTS
 
 
-Implementation Timeline
+## Implementation Timeline
 
 Over the weekend:
 
@@ -68,7 +68,7 @@ Day 3: Working on more road geometries, such as turns and hills.
 
 Day 4: Add sound effect and modify the render details.
 
-Bonus features
+## Bonus features
 These parts will be done during job searching phase
 
 - [ ] Add shoot em up game mechanism.
