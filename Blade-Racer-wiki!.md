@@ -2,7 +2,9 @@ Welcome to the Blade-Racer wiki!
 
 This is my first game project inspired by old school pseudo 3d technique and my favorite movie Blade Runner.
 
+[SIT TIGHT!](https://1a2b3c4dboban.github.io/Blade-Racer/)
 
+(The customized font is under construction, please ignore the default the font for now.)
 
 ## Functionality & MVP
 
@@ -32,7 +34,8 @@ This app will consist a full-screen canvas displaying everything within.
 
 Above is the game start wireframe, only with game start button and mute sound button.
 
-Above is the racing game wireframe, on top right there are stop button and mute sound button.
+![wireframe](https://raw.githubusercontent.com/1a2b3c4dBobAn/Blade-Racer/master/GitPics/bladeracerwireframe.png)
+Above is the racing game wireframe, on top right there are stop button.
 
 
 ## Architecture and Technologies
@@ -82,4 +85,21 @@ These parts will be done during job searching phase
 
 
 ## tutorial reference:
-https://codeincomplete.com/
+https://codeincomplete.com/                         shout out for Jake Gordon!
+
+http://www.extentofthejam.com/pseudo/               shout out for Lou!
+
+Many thanks for Ridley Scott Denis Villeneuve to create these fantastic movies.
+
+## Art sources:
+
+Some of art resources come from the orginal movies.
+
+Others comes from the following artists, many thanks for their fantastic works
+https://sketchfab.com/models/8cf75234d5ff4baf923bdabefd1ab9b7?ref=related
+
+
+The background music is the work of German artist Zombie HyperDrive
+https://www.youtube.com/watch?v=NZf15xVrOW8
+
+All images appeared in game are re-edited by Bob An
